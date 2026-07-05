@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="260" viewBox="0 0 640 260" role="img" aria-label="Timeline illustration for web browsers">
+  <rect width="640" height="260" fill="#f7fbfd"/>
+  <line x1="80" y1="130" x2="560" y2="130" stroke="#143f5f" stroke-width="8"/>
+  <g fill="#7fc1dc" stroke="#143f5f" stroke-width="5">
+    <circle cx="110" cy="130" r="22"/><circle cx="240" cy="130" r="22"/><circle cx="370" cy="130" r="22"/><circle cx="510" cy="130" r="22"/>
+  </g>
+  <g font-family="Arial" font-size="18" fill="#123047" text-anchor="middle">
+    <text x="110" y="85">1990</text><text x="240" y="85">1994</text><text x="370" y="85">2008</text><text x="510" y="85">Future</text>
+    <text x="110" y="178">First browser</text><text x="240" y="178">Netscape</text><text x="370" y="178">Chrome</text><text x="510" y="178">AI/VR</text>
+  </g>
+</svg>

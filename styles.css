@@ -1,0 +1,108 @@
+/* IT 3203 Milestone 1 - one shared CSS file for all pages */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #123047;
+    background-color: #eef4f8;
+}
+
+header {
+    background-color: #143f5f;
+    color: white;
+    padding: 35px 20px;
+    text-align: center;
+    border-bottom: 6px solid #7fc1dc;
+}
+
+header h1 {
+    margin: 0 0 10px 0;
+    font-size: 2.4rem;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 16px;
+    border: 1px solid #a9c8d8;
+    border-radius: 24px;
+}
+
+nav a:hover {
+    background-color: #7fc1dc;
+    color: #102f46;
+}
+
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 28px;
+    margin-bottom: 24px;
+    border: 1px solid #c9dce8;
+    border-radius: 12px;
+}
+
+.grid-two {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+img.illustration {
+    max-width: 100%;
+    border: 1px solid #c9dce8;
+    border-radius: 10px;
+    padding: 12px;
+    background-color: #f9fcfe;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #b8cfdd;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #d9edf7;
+}
+
+.key-term {
+    font-weight: bold;
+    color: #0b5e89;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #143f5f;
+    color: white;
+    margin-top: 40px;
+}
+
+footer a {
+    color: #d9edf7;
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" role="img" aria-label="Security shield illustration">
+  <rect width="640" height="320" fill="#f7fbfd"/>
+  <path d="M320 45 L475 105 V190 C475 245 405 285 320 300 C235 285 165 245 165 190 V105 Z" fill="#d9edf7" stroke="#143f5f" stroke-width="8"/>
+  <rect x="260" y="150" width="120" height="85" rx="12" fill="#ffffff" stroke="#143f5f" stroke-width="6"/>
+  <path d="M285 150 v-35 c0-25 20-45 35-45 s35 20 35 45 v35" fill="none" stroke="#143f5f" stroke-width="8"/>
+  <circle cx="320" cy="190" r="12" fill="#7fc1dc"/>
+</svg>
